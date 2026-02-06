@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+:root {
+  --color-deep-gray: #333333;
+  --color-tech-blue: #165DFF;
+  --color-pure-white: #FFFFFF;
+  --color-light-gray: #F5F7FA;
+  --color-text-primary: #1D2129;
+  --color-text-secondary: #4E5969;
+}
+
+body {
+  background-color: var(--color-light-gray);
+  color: var(--color-text-primary);
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  overflow: hidden;
+}
+
+@layer utilities {
+  .btn-primary {
+    @apply bg-[var(--color-tech-blue)] text-white hover:bg-blue-600 transition-colors shadow-sm;
+  }
+  
+  .card-base {
+    @apply bg-white rounded-lg shadow-sm border border-gray-200;
+  }
+  
+  .text-primary {
+    @apply text-[#1D2129];
+  }
+  
+  .text-secondary {
+    @apply text-[#4E5969];
+  }
+
+  .custom-scrollbar::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  
+  .custom-scrollbar::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  
+  .custom-scrollbar::-webkit-scrollbar-thumb {
+    background: #C9CDD4;
+    border-radius: 3px;
+  }
+  
+  .custom-scrollbar::-webkit-scrollbar-thumb:hover {
+    background: #A9AEB8;
+  }
+}
